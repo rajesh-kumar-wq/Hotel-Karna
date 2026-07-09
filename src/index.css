@@ -1,0 +1,78 @@
+:root {
+  /* Color tokens — hand-painted dhaba signboard palette */
+  --paper: #F3E6C9;
+  --paper-dark: #E9D8AE;
+  --brown: #3B2416;
+  --brown-soft: #5A3823;
+  --brick: #B5432C;
+  --brick-dark: #8C321F;
+  --mustard: #E3A72E;
+  --mustard-dark: #C68A1C;
+  --forest: #4C6B3F;
+  --forest-dark: #375029;
+  --charcoal: #241712;
+  --cream-white: #FBF4E2;
+
+  /* Type tokens */
+  --font-display: 'Alfa Slab One', cursive;
+  --font-body: 'Work Sans', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* Layout */
+  --max-width: 1160px;
+  --radius-token: 6px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--charcoal);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  background-image:
+    radial-gradient(rgba(59, 36, 22, 0.05) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--mustard);
+  color: var(--charcoal);
+}
+
+:focus-visible {
+  outline: 3px dashed var(--brick);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
